@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Virtual environment
+virtualenv/
+virtual-env/
+env/
+venv/
+.venv/
+
+# Data
+*.csv
+*.data
+*.json
+*.xls
+*.xlsx
+*.pkl
+*.pickle
+*.hdf5
+*.h5
+
+# Models
+*.model
+*.pth
+*.pt
+*.onnx
+*.tf
+*.tflite
+
+# Logs
+*.log
+
+# Miscellaneous
+*.zip
+*.tar.gz
+*.sqlite
